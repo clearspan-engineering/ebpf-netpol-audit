@@ -1,0 +1,5 @@
+bin/
+*.sarif
+*.jsonl.tmp
+coverage.out
+.DS_Store
